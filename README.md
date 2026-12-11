@@ -8,7 +8,6 @@ I build practical software solutions, interactive web platforms, and game engine
 
 ### 🚀 Featured Projects
 * **UNO GUI Game Engine:** Developed a complete graphical UNO card game in **C** using the **raylib** graphics library, featuring custom state management, game logic, and UI rendering.
-* **Interactive 3D Map of Pakistan:** Built a local, browser-based interactive 3D geographic visualization using **HTML5, CSS3, and JavaScript**.
 * **Parho Likho & StudentHub:** Architected student-focused entry-test preparation and academic resource platforms backed by **Supabase** and low-code database workflows.
 * **University Society Membership System:** Engineered a dual-portal web application featuring role-based views and dynamic society catalogs using **HTML, CSS, and JavaScript**.
 
